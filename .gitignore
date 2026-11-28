@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.DS_Store
+
+# Keep large/private dataset files out of Git
+*.csv
+data/raw/*
+!data/raw/.gitkeep
